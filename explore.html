@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge Explore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header_content">
+            <a href="index.html" class="logo_link"><h1 class="logo">SkillBridge</h1></a>
+            <nav>
+                <ul class="nav_list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html" class="active_link">Get Started</a></li>
+                    <li><a href="details.html">Profiles</a></li>
+                    <li><a href="interactive.html">Publish</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="submitted_profile.html">My Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="choice_page">
+            <p class="label">Choose Your Role</p>
+            <h2>What would you like to do?</h2>
+            <p class="choice_intro">Choose the option that matches your goal.</p>
+
+            <div class="choice_list">
+                <div id="hire_box" class="choice_box">
+                    <h3>Hire Someone</h3>
+                    <p>Find a student with the skills needed for your project or competition.</p>
+                    <button id="hire_button" class="button" type="button">Select Hire</button>
+                </div>
+
+                <div id="get_hired_box" class="choice_box">
+                    <h3>Get Hired</h3>
+                    <p>Show your skills and find a project or team that needs your help.</p>
+                    <button id="get_hired_button" class="button" type="button">Select Get Hired</button>
+                </div>
+            </div>
+
+            <p id="selection_status" class="selection_status">No option selected.</p>
+            <a id="continue_link" class="button button_light" href="#">Continue</a>
+        </section>
+
+        <script src="script.js"></script>
+    </main>
+
+    <footer>
+        <p>SkillBridge 2026, No rights reserved.</p>
+    </footer>
+</body>
+</html>

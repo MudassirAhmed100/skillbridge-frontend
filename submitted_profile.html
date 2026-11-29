@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header_content">
+            <a href="index.html" class="logo_link"><h1 class="logo">SkillBridge</h1></a>
+            <nav>
+                <ul class="nav_list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Get Started</a></li>
+                    <li><a href="details.html">Profiles</a></li>
+                    <li><a href="interactive.html">Publish</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="submitted_profile.html" class="active_link">My Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile_detail">
+            <p class="label">Submitted Profile</p>
+            <h2 id="display_name">Student Profile</h2>
+
+            <p><strong>Batch:</strong> <span id="display_batch"></span></p>
+            <p><strong>Skill Category:</strong> <span id="display_category"></span></p>
+
+            <h3>About</h3>
+            <p id="display_experience"></p>
+
+            <p><strong>LinkedIn:</strong> <span id="display_linkedin"></span></p>
+            <p><strong>GitHub:</strong> <span id="display_github"></span></p>
+
+            <a id="edit_profile_link" class="button" href="interactive.html">Edit Profile</a>
+            <a class="button button_light" href="details.html">Explore Other Profiles</a>
+        </section>
+
+        <script src="script.js"></script>
+    </main>
+
+    <footer>
+        <p>SkillBridge 2026, No rights reserved.</p>
+    </footer>
+</body>
+</html>

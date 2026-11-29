@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge: Publish Your Skills</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header_content">
+            <a href="index.html" class="logo_link"><h1 class="logo">SkillBridge</h1></a>
+            <nav>
+                <ul class="nav_list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Get Started</a></li>
+                    <li><a href="details.html">Profiles</a></li>
+                    <li><a href="interactive.html" class="active_link">Publish</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="submitted_profile.html">My Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile_page">
+            <h2>Publish your skills</h2>
+            <p class="choice_intro">Make/Update your profile.</p>
+
+            <form id="profile_form" class="profile_form">
+                <div class="form_group">
+                    <label for="student_name">Full name</label>
+                    <input id="student_name" type="text" maxlength="30" placeholder="Enter your name">
+                </div>
+
+                <div class="form_group">
+                    <label for="batch_number">Batch number</label>
+                    <input id="batch_number" type="text" maxlength="4" placeholder="Example: 2026">
+                </div>
+
+                <div class="form_group">
+                    <label for="skill_category">Skill category</label>
+                    <select id="skill_category">
+                        <option value="">Choose a category</option>
+                        <option value="programming">Programming</option>
+                        <option value="web_development">Web development</option>
+                        <option value="design">Design</option>
+                        <option value="research">Research and presentation</option>
+                    </select>
+                </div>
+
+                <div class="form_group">
+                    <label for="experience">Experience</label>
+                    <textarea id="experience" rows="4" maxlength="250" placeholder="Describe projects or skills you have used"></textarea>
+                </div>
+
+                <div class="form_group">
+                    <label for="linkedin">LinkedIn profile</label>
+                    <input id="linkedin" type="text" maxlength="50" placeholder="Optional">
+                </div>
+
+                <div class="form_group">
+                    <label for="github">GitHub profile</label>
+                    <input id="github" type="text" maxlength="150" placeholder="Optional">
+                </div>
+
+                <p id="form_status" class="selection_status"></p>
+
+                <button id="submit_button" class="button" type="submit">Submit Profile</button>
+            </form>
+        </section>
+
+        <script src="script.js"></script>
+    </main>
+
+    <footer>
+        <p>SkillBridge 2026, No rights reserved.</p>
+    </footer>
+</body>
+</html>

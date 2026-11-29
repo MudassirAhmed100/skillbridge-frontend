@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillBridge: Student Profiles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header_content">
+            <a href="index.html" class="logo_link"><h1 class="logo">SkillBridge</h1></a>
+            <nav>
+                <ul class="nav_list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Get Started</a></li>
+                    <li><a href="details.html" class="active_link">Profiles</a></li>
+                    <li><a href="interactive.html">Publish</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="submitted_profile.html">My Profile</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profiles_page">
+            <p class="label">Recruiter Search</p>
+            <h2>Find a student</h2>
+
+            <div class="search_box">
+                <label for="profile_search">Search by name or skill</label>
+                <input id="profile_search" type="text" placeholder="Example: web development">
+                <button id="search_button" class="button" type="button">Search</button>
+            </div>
+
+            <p id="search_status" class="selection_status">Showing all profiles.</p>
+
+            <div class="profile_list">
+                <article class="profile_card" data-search="ali khan programming python data">
+                    <h3><a href="ali_profile.html">Ali Khan</a></h3>
+                    <p><strong>Batch:</strong> 2026</p>
+                    <p><strong>Skills:</strong> Python, Data</p>
+                    <div class="profile_buttons">
+                        <a class="small_button" href="ali_profile.html">Profile</a>
+                        <a class="small_button" href="#">GitHub</a>
+                        <a class="small_button" href="#">LinkedIn</a>
+                    </div>
+                </article>
+
+                <article class="profile_card" data-search="noor hassan content writing research">
+                    <h3><a href="noor_profile.html">Noor Hassan</a></h3>
+                    <p><strong>Batch:</strong> 2027</p>
+                    <p><strong>Skills:</strong> Content Writing, Research</p>
+                    <div class="profile_buttons">
+                        <a class="small_button" href="noor_profile.html">Profile</a>
+                        <a class="small_button" href="#">GitHub</a>
+                        <a class="small_button" href="#">LinkedIn</a>
+                    </div>
+                </article>
+
+                <article class="profile_card" data-search="usman tariq web development data analysis">
+                    <h3><a href="usman_profile.html">Usman Tariq</a></h3>
+                    <p><strong>Batch:</strong> 2025</p>
+                    <p><strong>Skills:</strong> Web Development, Data Analysis</p>
+                    <div class="profile_buttons">
+                        <a class="small_button" href="usman_profile.html">Profile</a>
+                        <a class="small_button" href="#">GitHub</a>
+                        <a class="small_button" href="#">LinkedIn</a>
+                    </div>
+                </article>
+
+                <article class="profile_card" data-search="mehak shah graphic design video editing">
+                    <h3><a href="mehak_profile.html">Mehak Shah</a></h3>
+                    <p><strong>Batch:</strong> 2026</p>
+                    <p><strong>Skills:</strong> Graphic Design, Video Editing</p>
+                    <div class="profile_buttons">
+                        <a class="small_button" href="mehak_profile.html">Profile</a>
+                        <a class="small_button" href="#">GitHub</a>
+                        <a class="small_button" href="#">LinkedIn</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <script src="script.js"></script>
+    </main>
+
+    <footer>
+        <p>SkillBridge 2026, No rights reserved.</p>
+    </footer>
+</body>
+</html>
